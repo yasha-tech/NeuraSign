@@ -1,0 +1,13 @@
+feature,importance
+mean_smplx_value,0.2138740354868795
+mean_keypoint_confidence,0.16944208814888329
+std_smplx_value,0.129883338642366
+mean_smplx_motion,0.1009788517719444
+maximum_smplx_motion,0.0913722283829647
+frame_count,0.0909609184225205
+minimum_keypoint_confidence,0.07388184788080734
+maximum_2d_motion,0.06008937420951476
+mean_2d_motion,0.024592565326405736
+std_2d_motion,0.024530811229640497
+left_hand_valid_ratio,0.015833302183026848
+right_hand_valid_ratio,0.0045606383150464

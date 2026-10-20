@@ -1,0 +1,28 @@
+{
+    "dataset": "Kaggle ASL",
+    "algorithm": "Decision Tree",
+    "criterion": "entropy",
+    "splitting_method": "information gain",
+    "best_max_depth": 5,
+    "best_min_samples_leaf": 1,
+    "validation_accuracy": 0.9061825470243602,
+    "validation_macro_f1": 0.8871181436039995,
+    "test_accuracy": 0.9023683236709017,
+    "test_macro_precision": 0.9266396835878975,
+    "test_macro_recall": 0.8529568588697205,
+    "test_macro_f1": 0.8839811535080041,
+    "test_weighted_f1": 0.902079246503078,
+    "tree_depth": 5,
+    "tree_nodes": 61,
+    "training_records": 51879,
+    "validation_records": 12972,
+    "testing_records": 16214,
+    "features": [
+        "english_word_count",
+        "english_character_count",
+        "average_word_length",
+        "punctuation_count",
+        "question_mark_count",
+        "digit_count"
+    ]
+}

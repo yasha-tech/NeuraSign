@@ -1,0 +1,15 @@
+{
+    "dataset": "ASLG-PC12",
+    "model": "ID3 Decision Tree",
+    "comparison_type": "Controlled comparison using the same test split as Gaussian Naive Bayes",
+    "criterion": "entropy",
+    "max_depth": 8,
+    "min_samples_leaf": 10,
+    "test_accuracy": 0.9594847481878096,
+    "test_macro_precision": 0.9596987352274259,
+    "test_macro_recall": 0.9596074662169447,
+    "test_macro_f1": 0.959651599274172,
+    "test_weighted_precision": 0.9595207606595799,
+    "test_weighted_recall": 0.9594847481878096,
+    "test_weighted_f1": 0.9595012796814554
+}

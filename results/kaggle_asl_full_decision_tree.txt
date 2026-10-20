@@ -1,0 +1,91 @@
+|--- english_word_count <= 13.500
+|   |--- english_word_count <= 6.500
+|   |   |--- english_word_count <= 5.500
+|   |   |   |--- english_word_count <= 4.500
+|   |   |   |   |--- class: Short
+|   |   |   |--- english_word_count >  4.500
+|   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |--- class: Short
+|   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |--- class: Short
+|   |   |--- english_word_count >  5.500
+|   |   |   |--- punctuation_count <= 0.500
+|   |   |   |   |--- english_character_count <= 38.500
+|   |   |   |   |   |--- class: Short
+|   |   |   |   |--- english_character_count >  38.500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |--- punctuation_count >  0.500
+|   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |--- class: Medium
+|   |--- english_word_count >  6.500
+|   |   |--- english_word_count <= 12.500
+|   |   |   |--- english_word_count <= 8.500
+|   |   |   |   |--- punctuation_count <= 0.500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- punctuation_count >  0.500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |--- english_word_count >  8.500
+|   |   |   |   |--- english_word_count <= 11.500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- english_word_count >  11.500
+|   |   |   |   |   |--- class: Medium
+|   |   |--- english_word_count >  12.500
+|   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |--- punctuation_count <= 0.500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- punctuation_count >  0.500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |--- class: Medium
+|--- english_word_count >  13.500
+|   |--- english_word_count <= 15.500
+|   |   |--- english_word_count <= 14.500
+|   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |--- punctuation_count <= 0.500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- punctuation_count >  0.500
+|   |   |   |   |   |--- class: Medium
+|   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |--- average_word_length <= 6.250
+|   |   |   |   |   |--- class: Long
+|   |   |   |   |--- average_word_length >  6.250
+|   |   |   |   |   |--- class: Long
+|   |   |--- english_word_count >  14.500
+|   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |--- average_word_length <= 6.767
+|   |   |   |   |   |--- class: Long
+|   |   |   |   |--- average_word_length >  6.767
+|   |   |   |   |   |--- class: Long
+|   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |--- average_word_length <= 5.833
+|   |   |   |   |   |--- class: Long
+|   |   |   |   |--- average_word_length >  5.833
+|   |   |   |   |   |--- class: Long
+|   |--- english_word_count >  15.500
+|   |   |--- english_word_count <= 17.500
+|   |   |   |--- english_word_count <= 16.500
+|   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |--- class: Long
+|   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |--- class: Long
+|   |   |   |--- english_word_count >  16.500
+|   |   |   |   |--- punctuation_count <= 0.500
+|   |   |   |   |   |--- class: Long
+|   |   |   |   |--- punctuation_count >  0.500
+|   |   |   |   |   |--- class: Long
+|   |   |--- english_word_count >  17.500
+|   |   |   |--- english_word_count <= 18.500
+|   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |--- class: Long
+|   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |--- class: Long
+|   |   |   |--- english_word_count >  18.500
+|   |   |   |   |--- average_word_length <= 5.117
+|   |   |   |   |   |--- class: Long
+|   |   |   |   |--- average_word_length >  5.117
+|   |   |   |   |   |--- class: Long

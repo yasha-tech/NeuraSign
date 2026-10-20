@@ -1,0 +1,1054 @@
+|--- character_count <= 75.500
+|   |--- character_count <= 46.500
+|   |   |--- character_count <= 33.500
+|   |   |   |--- character_count <= 24.500
+|   |   |   |   |--- character_count <= 3.500
+|   |   |   |   |   |--- class: Short
+|   |   |   |   |--- character_count >  3.500
+|   |   |   |   |   |--- character_count <= 13.500
+|   |   |   |   |   |   |--- average_word_length <= 5.250
+|   |   |   |   |   |   |   |--- character_count <= 7.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.500
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.500
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- character_count >  7.500
+|   |   |   |   |   |   |   |   |--- character_count <= 10.500
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- character_count >  10.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 11.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- character_count >  11.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |--- average_word_length >  5.250
+|   |   |   |   |   |   |   |--- character_count <= 12.500
+|   |   |   |   |   |   |   |   |--- character_count <= 7.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 6.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- character_count >  6.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- character_count >  7.500
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 5.608
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  5.608
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- character_count >  12.500
+|   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |--- character_count >  13.500
+|   |   |   |   |   |   |--- punctuation_count <= 3.500
+|   |   |   |   |   |   |   |--- word_count <= 5.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.550
+|   |   |   |   |   |   |   |   |   |--- character_count <= 15.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- character_count >  15.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.550
+|   |   |   |   |   |   |   |   |   |--- character_count <= 17.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- character_count >  17.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- word_count >  5.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.083
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.083
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |--- punctuation_count >  3.500
+|   |   |   |   |   |   |   |--- class: Short
+|   |   |   |--- character_count >  24.500
+|   |   |   |   |--- punctuation_count <= 3.500
+|   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |--- average_word_length <= 3.690
+|   |   |   |   |   |   |   |--- character_count <= 25.500
+|   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- character_count >  25.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.619
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.882
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.882
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.619
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |--- average_word_length >  3.690
+|   |   |   |   |   |   |   |--- character_count <= 27.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 5.608
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 5.050
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  5.050
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- average_word_length >  5.608
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- character_count >  27.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.774
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.774
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.417
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.417
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.845
+|   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |--- unique_word_ratio >  0.845
+|   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.381
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 3.268
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  3.268
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.381
+|   |   |   |   |   |   |   |   |   |--- character_count <= 25.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- character_count >  25.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.267
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 3.774
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  3.774
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.267
+|   |   |   |   |   |   |   |   |   |--- character_count <= 31.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- character_count >  31.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |--- punctuation_count >  3.500
+|   |   |   |   |   |--- character_count <= 29.500
+|   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |--- character_count >  29.500
+|   |   |   |   |   |   |--- class: Short
+|   |   |--- character_count >  33.500
+|   |   |   |--- character_count <= 38.500
+|   |   |   |   |--- unique_word_ratio <= 0.866
+|   |   |   |   |   |--- average_word_length <= 4.357
+|   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |--- average_word_length >  4.357
+|   |   |   |   |   |   |--- class: Short
+|   |   |   |   |--- unique_word_ratio >  0.866
+|   |   |   |   |   |--- average_word_length <= 3.167
+|   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |--- average_word_length >  3.167
+|   |   |   |   |   |   |--- average_word_length <= 5.250
+|   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 5.083
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- average_word_length >  5.083
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |--- character_count <= 35.500
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- character_count >  35.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 36.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- character_count >  36.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |--- average_word_length >  5.250
+|   |   |   |   |   |   |   |--- word_count <= 5.500
+|   |   |   |   |   |   |   |   |--- character_count <= 34.500
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- character_count >  34.500
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- word_count >  5.500
+|   |   |   |   |   |   |   |   |--- character_count <= 37.500
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- character_count >  37.500
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |--- character_count >  38.500
+|   |   |   |   |--- unique_word_ratio <= 0.789
+|   |   |   |   |   |--- class: Short
+|   |   |   |   |--- unique_word_ratio >  0.789
+|   |   |   |   |   |--- character_count <= 43.500
+|   |   |   |   |   |   |--- average_word_length <= 3.250
+|   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |--- average_word_length >  3.250
+|   |   |   |   |   |   |   |--- word_count <= 9.500
+|   |   |   |   |   |   |   |   |--- character_count <= 40.500
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- character_count >  40.500
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 3.722
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  3.722
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- word_count >  9.500
+|   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |--- character_count >  43.500
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.882
+|   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |--- unique_word_ratio >  0.882
+|   |   |   |   |   |   |   |--- average_word_length <= 4.812
+|   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.905
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.905
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 45.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- character_count >  45.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- average_word_length >  4.812
+|   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 45.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- character_count >  45.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 5.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  5.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |--- character_count >  46.500
+|   |   |--- character_count <= 62.500
+|   |   |   |--- character_count <= 54.500
+|   |   |   |   |--- average_word_length <= 3.199
+|   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- average_word_length >  3.199
+|   |   |   |   |   |--- character_count <= 48.500
+|   |   |   |   |   |   |--- word_count <= 8.500
+|   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |--- character_count <= 47.500
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- character_count >  47.500
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |--- word_count >  8.500
+|   |   |   |   |   |   |   |--- unique_word_ratio <= 0.955
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.905
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.905
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- unique_word_ratio >  0.955
+|   |   |   |   |   |   |   |   |--- word_count <= 9.500
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- word_count >  9.500
+|   |   |   |   |   |   |   |   |   |--- word_count <= 10.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- word_count >  10.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |--- character_count >  48.500
+|   |   |   |   |   |   |--- average_word_length <= 4.150
+|   |   |   |   |   |   |   |--- punctuation_count <= 3.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.050
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 3.864
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  3.864
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.050
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.950
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.950
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- punctuation_count >  3.500
+|   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |--- average_word_length >  4.150
+|   |   |   |   |   |   |   |--- average_word_length <= 5.312
+|   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 52.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- character_count >  52.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 51.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- character_count >  51.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |--- average_word_length >  5.312
+|   |   |   |   |   |   |   |   |--- average_word_length <= 5.438
+|   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- average_word_length >  5.438
+|   |   |   |   |   |   |   |   |   |--- word_count <= 7.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- word_count >  7.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |--- character_count >  54.500
+|   |   |   |   |--- character_count <= 57.500
+|   |   |   |   |   |--- unique_word_ratio <= 0.809
+|   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- unique_word_ratio >  0.809
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.871
+|   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- unique_word_ratio >  0.871
+|   |   |   |   |   |   |   |--- character_count <= 56.500
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.913
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.913
+|   |   |   |   |   |   |   |   |   |--- word_count <= 9.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- word_count >  9.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- character_count >  56.500
+|   |   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |   |--- word_count <= 10.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- word_count >  10.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.053
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.053
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |--- character_count >  57.500
+|   |   |   |   |   |--- average_word_length <= 4.500
+|   |   |   |   |   |   |--- average_word_length <= 4.409
+|   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |--- word_count <= 13.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 61.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- character_count >  61.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- word_count >  13.500
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 3.250
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  3.250
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.926
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 3.654
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  3.654
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.926
+|   |   |   |   |   |   |   |   |   |--- character_count <= 59.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- character_count >  59.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- average_word_length >  4.409
+|   |   |   |   |   |   |   |--- unique_word_ratio <= 0.955
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- unique_word_ratio >  0.955
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- average_word_length >  4.500
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.882
+|   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |--- unique_word_ratio >  0.882
+|   |   |   |   |   |   |   |--- unique_word_ratio <= 0.955
+|   |   |   |   |   |   |   |   |--- word_count <= 10.500
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- word_count >  10.500
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- unique_word_ratio >  0.955
+|   |   |   |   |   |   |   |   |--- word_count <= 9.500
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- word_count >  9.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 59.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- character_count >  59.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |--- character_count >  62.500
+|   |   |   |--- character_count <= 66.500
+|   |   |   |   |--- unique_word_ratio <= 0.939
+|   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.852
+|   |   |   |   |   |   |   |--- unique_word_ratio <= 0.793
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- unique_word_ratio >  0.793
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- unique_word_ratio >  0.852
+|   |   |   |   |   |   |   |--- character_count <= 64.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.962
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.926
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.926
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.962
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- character_count >  64.500
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.926
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.926
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.826
+|   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |--- unique_word_ratio >  0.826
+|   |   |   |   |   |   |   |--- word_count <= 13.500
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.905
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.905
+|   |   |   |   |   |   |   |   |   |--- character_count <= 64.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- character_count >  64.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- word_count >  13.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- unique_word_ratio >  0.939
+|   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |--- average_word_length <= 3.962
+|   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- average_word_length >  3.962
+|   |   |   |   |   |   |   |--- character_count <= 65.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.458
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.458
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- character_count >  65.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |--- character_count <= 65.500
+|   |   |   |   |   |   |   |--- average_word_length <= 4.205
+|   |   |   |   |   |   |   |   |--- character_count <= 64.500
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Short
+|   |   |   |   |   |   |   |   |--- character_count >  64.500
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- average_word_length >  4.205
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.458
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.458
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 3.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  3.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- character_count >  65.500
+|   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |--- character_count >  66.500
+|   |   |   |   |--- unique_word_ratio <= 0.774
+|   |   |   |   |   |--- word_count <= 15.500
+|   |   |   |   |   |   |--- average_word_length <= 4.297
+|   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- average_word_length >  4.297
+|   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- word_count >  15.500
+|   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- unique_word_ratio >  0.774
+|   |   |   |   |   |--- average_word_length <= 5.216
+|   |   |   |   |   |   |--- character_count <= 74.500
+|   |   |   |   |   |   |   |--- character_count <= 73.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 5.125
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.875
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.875
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- average_word_length >  5.125
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- character_count >  73.500
+|   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.931
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.931
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.903
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.903
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- character_count >  74.500
+|   |   |   |   |   |   |   |--- punctuation_count <= 3.500
+|   |   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.248
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.248
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- punctuation_count >  3.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- average_word_length >  5.216
+|   |   |   |   |   |   |--- character_count <= 70.500
+|   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- character_count >  70.500
+|   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|--- character_count >  75.500
+|   |--- character_count <= 121.500
+|   |   |--- character_count <= 95.500
+|   |   |   |--- character_count <= 85.500
+|   |   |   |   |--- character_count <= 80.500
+|   |   |   |   |   |--- punctuation_count <= 3.500
+|   |   |   |   |   |   |--- average_word_length <= 4.300
+|   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |--- character_count <= 77.500
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.886
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.886
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- character_count >  77.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 79.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- character_count >  79.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.618
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 3.559
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  3.559
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.618
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.908
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.908
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- average_word_length >  4.300
+|   |   |   |   |   |   |   |--- average_word_length <= 4.607
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.536
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.898
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.898
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.536
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- average_word_length >  4.607
+|   |   |   |   |   |   |   |   |--- character_count <= 79.500
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- character_count >  79.500
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- punctuation_count >  3.500
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.972
+|   |   |   |   |   |   |   |--- word_count <= 16.500
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.931
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.862
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.862
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.931
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- word_count >  16.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- unique_word_ratio >  0.972
+|   |   |   |   |   |   |   |--- average_word_length <= 4.750
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.098
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.098
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- average_word_length >  4.750
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- character_count >  80.500
+|   |   |   |   |   |--- unique_word_ratio <= 0.844
+|   |   |   |   |   |   |--- word_count <= 15.500
+|   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- word_count >  15.500
+|   |   |   |   |   |   |   |--- average_word_length <= 3.583
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- average_word_length >  3.583
+|   |   |   |   |   |   |   |   |--- character_count <= 82.500
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- character_count >  82.500
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- unique_word_ratio >  0.844
+|   |   |   |   |   |   |--- average_word_length <= 5.500
+|   |   |   |   |   |   |   |--- unique_word_ratio <= 0.935
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.583
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.583
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 3.694
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  3.694
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- unique_word_ratio >  0.935
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.567
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.975
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.975
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.567
+|   |   |   |   |   |   |   |   |   |--- character_count <= 82.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- character_count >  82.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- average_word_length >  5.500
+|   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |--- character_count >  85.500
+|   |   |   |   |--- average_word_length <= 5.414
+|   |   |   |   |   |--- average_word_length <= 5.167
+|   |   |   |   |   |   |--- character_count <= 88.500
+|   |   |   |   |   |   |   |--- average_word_length <= 3.861
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.795
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.795
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.846
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.846
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- average_word_length >  3.861
+|   |   |   |   |   |   |   |   |--- word_count <= 16.500
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.904
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.904
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- word_count >  16.500
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- character_count >  88.500
+|   |   |   |   |   |   |   |--- average_word_length <= 4.139
+|   |   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.902
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.902
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 3.561
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  3.561
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- average_word_length >  4.139
+|   |   |   |   |   |   |   |   |--- character_count <= 89.500
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.460
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.460
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- character_count >  89.500
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.828
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.828
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- average_word_length >  5.167
+|   |   |   |   |   |   |--- average_word_length <= 5.276
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- average_word_length >  5.276
+|   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- average_word_length >  5.414
+|   |   |   |   |   |--- class: Medium
+|   |   |--- character_count >  95.500
+|   |   |   |--- character_count <= 107.500
+|   |   |   |   |--- character_count <= 101.500
+|   |   |   |   |   |--- average_word_length <= 3.370
+|   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |--- average_word_length >  3.370
+|   |   |   |   |   |   |--- average_word_length <= 3.605
+|   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |--- character_count <= 99.500
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- character_count >  99.500
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- average_word_length >  3.605
+|   |   |   |   |   |   |   |--- unique_word_ratio <= 0.743
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- unique_word_ratio >  0.743
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.690
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.884
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.884
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.690
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.805
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.805
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |--- character_count >  101.500
+|   |   |   |   |   |--- unique_word_ratio <= 0.860
+|   |   |   |   |   |   |--- punctuation_count <= 4.500
+|   |   |   |   |   |   |   |--- average_word_length <= 3.468
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- average_word_length >  3.468
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.630
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.630
+|   |   |   |   |   |   |   |   |   |--- character_count <= 106.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- character_count >  106.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- punctuation_count >  4.500
+|   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |--- unique_word_ratio >  0.860
+|   |   |   |   |   |   |--- average_word_length <= 4.553
+|   |   |   |   |   |   |   |--- average_word_length <= 4.447
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.587
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.587
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 3.711
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  3.711
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  4.447
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- average_word_length >  4.553
+|   |   |   |   |   |   |   |--- average_word_length <= 5.324
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.806
+|   |   |   |   |   |   |   |   |   |--- character_count <= 105.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- character_count >  105.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.806
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  5.324
+|   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |--- character_count >  107.500
+|   |   |   |   |--- character_count <= 113.500
+|   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |--- word_count <= 24.500
+|   |   |   |   |   |   |   |--- unique_word_ratio <= 0.872
+|   |   |   |   |   |   |   |   |--- word_count <= 22.500
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.833
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.833
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- word_count >  22.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 111.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- character_count >  111.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- unique_word_ratio >  0.872
+|   |   |   |   |   |   |   |   |--- character_count <= 109.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 108.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- character_count >  108.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- character_count >  109.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 110.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- character_count >  110.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |--- word_count >  24.500
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.733
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- unique_word_ratio >  0.733
+|   |   |   |   |   |   |   |--- unique_word_ratio <= 0.796
+|   |   |   |   |   |   |   |   |--- character_count <= 110.500
+|   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |   |--- character_count >  110.500
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- unique_word_ratio >  0.796
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.475
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 5.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  5.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.475
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.943
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.943
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |--- character_count >  113.500
+|   |   |   |   |   |--- punctuation_count <= 5.500
+|   |   |   |   |   |   |--- average_word_length <= 5.132
+|   |   |   |   |   |   |   |--- unique_word_ratio <= 0.956
+|   |   |   |   |   |   |   |   |--- punctuation_count <= 4.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 117.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- character_count >  117.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- punctuation_count >  4.500
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.289
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.289
+|   |   |   |   |   |   |   |   |   |   |--- class: Medium
+|   |   |   |   |   |   |   |--- unique_word_ratio >  0.956
+|   |   |   |   |   |   |   |   |--- character_count <= 118.500
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.959
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.959
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- character_count >  118.500
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- average_word_length >  5.132
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |--- punctuation_count >  5.500
+|   |   |   |   |   |   |--- average_word_length <= 4.244
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- average_word_length >  4.244
+|   |   |   |   |   |   |   |--- class: Long
+|   |--- character_count >  121.500
+|   |   |--- character_count <= 160.500
+|   |   |   |--- character_count <= 139.500
+|   |   |   |   |--- character_count <= 131.500
+|   |   |   |   |   |--- character_count <= 123.500
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.774
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- unique_word_ratio >  0.774
+|   |   |   |   |   |   |   |--- average_word_length <= 3.940
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.843
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.843
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  3.940
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.747
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.915
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.915
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.747
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |--- character_count >  123.500
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.982
+|   |   |   |   |   |   |   |--- unique_word_ratio <= 0.865
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.844
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.511
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.511
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.844
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.854
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.854
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- unique_word_ratio >  0.865
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.224
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.100
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.100
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.224
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.354
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.354
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- unique_word_ratio >  0.982
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |--- character_count >  131.500
+|   |   |   |   |   |--- average_word_length <= 5.205
+|   |   |   |   |   |   |--- average_word_length <= 4.851
+|   |   |   |   |   |   |   |--- unique_word_ratio <= 0.696
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- unique_word_ratio >  0.696
+|   |   |   |   |   |   |   |   |--- character_count <= 134.500
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.922
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.922
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- character_count >  134.500
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 3.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  3.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- average_word_length >  4.851
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |--- average_word_length >  5.205
+|   |   |   |   |   |   |--- class: Long
+|   |   |   |--- character_count >  139.500
+|   |   |   |   |--- word_count <= 30.500
+|   |   |   |   |   |--- unique_word_ratio <= 0.930
+|   |   |   |   |   |   |--- average_word_length <= 4.827
+|   |   |   |   |   |   |   |--- average_word_length <= 3.750
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  3.750
+|   |   |   |   |   |   |   |   |--- punctuation_count <= 5.500
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.725
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.725
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- punctuation_count >  5.500
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.876
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.876
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- average_word_length >  4.827
+|   |   |   |   |   |   |   |--- average_word_length <= 5.122
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.877
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.877
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  5.122
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |--- unique_word_ratio >  0.930
+|   |   |   |   |   |   |--- character_count <= 143.500
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- character_count >  143.500
+|   |   |   |   |   |   |   |--- average_word_length <= 4.305
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  4.305
+|   |   |   |   |   |   |   |   |--- character_count <= 149.500
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- character_count >  149.500
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.572
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.572
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |--- word_count >  30.500
+|   |   |   |   |   |--- punctuation_count <= 4.500
+|   |   |   |   |   |   |--- average_word_length <= 3.463
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- average_word_length >  3.463
+|   |   |   |   |   |   |   |--- average_word_length <= 3.547
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  3.547
+|   |   |   |   |   |   |   |   |--- character_count <= 147.500
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- character_count >  147.500
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.714
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.714
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |--- punctuation_count >  4.500
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.821
+|   |   |   |   |   |   |   |--- character_count <= 156.500
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- character_count >  156.500
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- unique_word_ratio >  0.821
+|   |   |   |   |   |   |   |--- average_word_length <= 3.875
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  3.875
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |--- character_count >  160.500
+|   |   |   |--- character_count <= 198.500
+|   |   |   |   |--- character_count <= 179.500
+|   |   |   |   |   |--- average_word_length <= 4.492
+|   |   |   |   |   |   |--- average_word_length <= 4.197
+|   |   |   |   |   |   |   |--- character_count <= 167.500
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.077
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 3.940
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  3.940
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.077
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- character_count >  167.500
+|   |   |   |   |   |   |   |   |--- punctuation_count <= 3.500
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  1.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- punctuation_count >  3.500
+|   |   |   |   |   |   |   |   |   |--- character_count <= 172.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- character_count >  172.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- average_word_length >  4.197
+|   |   |   |   |   |   |   |--- average_word_length <= 4.222
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  4.222
+|   |   |   |   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.277
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.277
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |--- average_word_length >  4.492
+|   |   |   |   |   |   |--- average_word_length <= 4.949
+|   |   |   |   |   |   |   |--- average_word_length <= 4.590
+|   |   |   |   |   |   |   |   |--- average_word_length <= 4.555
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- average_word_length >  4.555
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  4.590
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- average_word_length >  4.949
+|   |   |   |   |   |   |   |--- average_word_length <= 5.105
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  5.105
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |--- character_count >  179.500
+|   |   |   |   |   |--- punctuation_count <= 3.500
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.766
+|   |   |   |   |   |   |   |--- average_word_length <= 3.769
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  3.769
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.742
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.742
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- unique_word_ratio >  0.766
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |--- punctuation_count >  3.500
+|   |   |   |   |   |   |--- word_count <= 33.500
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- word_count >  33.500
+|   |   |   |   |   |   |   |--- unique_word_ratio <= 0.831
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.763
+|   |   |   |   |   |   |   |   |   |--- character_count <= 186.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- character_count >  186.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.763
+|   |   |   |   |   |   |   |   |   |--- punctuation_count <= 5.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- punctuation_count >  5.500
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- unique_word_ratio >  0.831
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.948
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.948
+|   |   |   |   |   |   |   |   |   |--- average_word_length <= 4.137
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |   |--- average_word_length >  4.137
+|   |   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |--- character_count >  198.500
+|   |   |   |   |--- unique_word_ratio <= 0.646
+|   |   |   |   |   |--- punctuation_count <= 2.500
+|   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |--- punctuation_count >  2.500
+|   |   |   |   |   |   |--- average_word_length <= 3.784
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- average_word_length >  3.784
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |--- unique_word_ratio >  0.646
+|   |   |   |   |   |--- character_count <= 212.500
+|   |   |   |   |   |   |--- average_word_length <= 3.976
+|   |   |   |   |   |   |   |--- average_word_length <= 3.839
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  3.839
+|   |   |   |   |   |   |   |   |--- unique_word_ratio <= 0.777
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- unique_word_ratio >  0.777
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- average_word_length >  3.976
+|   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |--- character_count >  212.500
+|   |   |   |   |   |   |--- unique_word_ratio <= 0.893
+|   |   |   |   |   |   |   |--- average_word_length <= 3.868
+|   |   |   |   |   |   |   |   |--- average_word_length <= 3.852
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |   |--- average_word_length >  3.852
+|   |   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  3.868
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |--- unique_word_ratio >  0.893
+|   |   |   |   |   |   |   |--- average_word_length <= 4.550
+|   |   |   |   |   |   |   |   |--- class: Long
+|   |   |   |   |   |   |   |--- average_word_length >  4.550
+|   |   |   |   |   |   |   |   |--- class: Long

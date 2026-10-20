@@ -1,0 +1,25 @@
+{
+    "dataset": "ASLG-PC12",
+    "algorithm": "Decision Tree",
+    "criterion": "entropy",
+    "splitting_method": "information gain",
+    "max_depth_setting": 8,
+    "min_samples_leaf_setting": 10,
+    "actual_tree_depth": 8,
+    "number_of_leaves": 243,
+    "compact_training_rows": 154180,
+    "compact_testing_rows": 38546,
+    "original_training_records": 19281327,
+    "original_testing_records": 4719013,
+    "test_accuracy": 0.9594847481878096,
+    "test_macro_precision": 0.9596987352274259,
+    "test_macro_recall": 0.9596074662169447,
+    "test_macro_f1": 0.959651599274172,
+    "test_weighted_f1": 0.9595012796814554,
+    "features": [
+        "english_word_count",
+        "english_character_count",
+        "punctuation_count",
+        "has_question_mark"
+    ]
+}

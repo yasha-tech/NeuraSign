@@ -1,0 +1,301 @@
+|--- mean_smplx_value <= 0.13
+|   |--- mean_keypoint_confidence <= -0.24
+|   |   |--- maximum_smplx_motion <= -0.16
+|   |   |   |--- mean_keypoint_confidence <= -0.67
+|   |   |   |   |--- std_smplx_value <= -1.20
+|   |   |   |   |   |--- mean_keypoint_confidence <= -1.08
+|   |   |   |   |   |   |--- maximum_smplx_motion <= -0.75
+|   |   |   |   |   |   |   |--- class: almost
+|   |   |   |   |   |   |--- maximum_smplx_motion >  -0.75
+|   |   |   |   |   |   |   |--- class: africa
+|   |   |   |   |   |--- mean_keypoint_confidence >  -1.08
+|   |   |   |   |   |   |--- mean_smplx_motion <= -0.77
+|   |   |   |   |   |   |   |--- class: adverb
+|   |   |   |   |   |   |--- mean_smplx_motion >  -0.77
+|   |   |   |   |   |   |   |--- class: approve
+|   |   |   |   |--- std_smplx_value >  -1.20
+|   |   |   |   |   |--- maximum_2d_motion <= -0.13
+|   |   |   |   |   |   |--- mean_smplx_motion <= -0.87
+|   |   |   |   |   |   |   |--- class: admit
+|   |   |   |   |   |   |--- mean_smplx_motion >  -0.87
+|   |   |   |   |   |   |   |--- class: alligator
+|   |   |   |   |   |--- maximum_2d_motion >  -0.13
+|   |   |   |   |   |   |--- minimum_keypoint_confidence <= -0.50
+|   |   |   |   |   |   |   |--- class: already
+|   |   |   |   |   |   |--- minimum_keypoint_confidence >  -0.50
+|   |   |   |   |   |   |   |--- class: adverb
+|   |   |   |--- mean_keypoint_confidence >  -0.67
+|   |   |   |   |--- frame_count <= 0.04
+|   |   |   |   |   |--- frame_count <= -0.81
+|   |   |   |   |   |   |--- std_smplx_value <= -1.26
+|   |   |   |   |   |   |   |--- class: accident
+|   |   |   |   |   |   |--- std_smplx_value >  -1.26
+|   |   |   |   |   |   |   |--- class: ago
+|   |   |   |   |   |--- frame_count >  -0.81
+|   |   |   |   |   |   |--- class: about
+|   |   |   |   |--- frame_count >  0.04
+|   |   |   |   |   |--- maximum_2d_motion <= -0.13
+|   |   |   |   |   |   |--- mean_keypoint_confidence <= -0.50
+|   |   |   |   |   |   |   |--- class: afraid
+|   |   |   |   |   |   |--- mean_keypoint_confidence >  -0.50
+|   |   |   |   |   |   |   |--- class: answer
+|   |   |   |   |   |--- maximum_2d_motion >  -0.13
+|   |   |   |   |   |   |--- minimum_keypoint_confidence <= -0.49
+|   |   |   |   |   |   |   |--- class: adapt
+|   |   |   |   |   |   |--- minimum_keypoint_confidence >  -0.49
+|   |   |   |   |   |   |   |--- class: a lot
+|   |   |--- maximum_smplx_motion >  -0.16
+|   |   |   |--- frame_count <= 0.02
+|   |   |   |   |--- mean_2d_motion <= 1.08
+|   |   |   |   |   |--- minimum_keypoint_confidence <= -0.49
+|   |   |   |   |   |   |--- class: attend
+|   |   |   |   |   |--- minimum_keypoint_confidence >  -0.49
+|   |   |   |   |   |   |--- class: africa
+|   |   |   |   |--- mean_2d_motion >  1.08
+|   |   |   |   |   |--- left_hand_valid_ratio <= -0.29
+|   |   |   |   |   |   |--- class: amazing
+|   |   |   |   |   |--- left_hand_valid_ratio >  -0.29
+|   |   |   |   |   |   |--- class: adjective
+|   |   |   |--- frame_count >  0.02
+|   |   |   |   |--- mean_smplx_value <= -0.34
+|   |   |   |   |   |--- mean_keypoint_confidence <= -0.53
+|   |   |   |   |   |   |--- class: algebra
+|   |   |   |   |   |--- mean_keypoint_confidence >  -0.53
+|   |   |   |   |   |   |--- class: apart
+|   |   |   |   |--- mean_smplx_value >  -0.34
+|   |   |   |   |   |--- mean_smplx_motion <= 0.04
+|   |   |   |   |   |   |--- class: adult
+|   |   |   |   |   |--- mean_smplx_motion >  0.04
+|   |   |   |   |   |   |--- class: argue
+|   |--- mean_keypoint_confidence >  -0.24
+|   |   |--- mean_smplx_value <= -0.66
+|   |   |   |--- mean_smplx_motion <= 0.03
+|   |   |   |   |--- maximum_smplx_motion <= -0.68
+|   |   |   |   |   |--- minimum_keypoint_confidence <= 2.31
+|   |   |   |   |   |   |--- mean_keypoint_confidence <= 0.35
+|   |   |   |   |   |   |   |--- class: abdomen
+|   |   |   |   |   |   |--- mean_keypoint_confidence >  0.35
+|   |   |   |   |   |   |   |--- class: admire
+|   |   |   |   |   |--- minimum_keypoint_confidence >  2.31
+|   |   |   |   |   |   |--- class: a lot
+|   |   |   |   |--- maximum_smplx_motion >  -0.68
+|   |   |   |   |   |--- maximum_smplx_motion <= -0.27
+|   |   |   |   |   |   |--- std_2d_motion <= -1.09
+|   |   |   |   |   |   |   |--- class: act
+|   |   |   |   |   |   |--- std_2d_motion >  -1.09
+|   |   |   |   |   |   |   |--- class: arrive
+|   |   |   |   |   |--- maximum_smplx_motion >  -0.27
+|   |   |   |   |   |   |--- maximum_smplx_motion <= 0.42
+|   |   |   |   |   |   |   |--- maximum_smplx_motion <= 0.01
+|   |   |   |   |   |   |   |   |--- class: animal
+|   |   |   |   |   |   |   |--- maximum_smplx_motion >  0.01
+|   |   |   |   |   |   |   |   |--- class: accident
+|   |   |   |   |   |   |--- maximum_smplx_motion >  0.42
+|   |   |   |   |   |   |   |--- class: ahead
+|   |   |   |--- mean_smplx_motion >  0.03
+|   |   |   |   |--- std_2d_motion <= 0.13
+|   |   |   |   |   |--- maximum_smplx_motion <= 0.34
+|   |   |   |   |   |   |--- mean_keypoint_confidence <= 0.51
+|   |   |   |   |   |   |   |--- class: accident
+|   |   |   |   |   |   |--- mean_keypoint_confidence >  0.51
+|   |   |   |   |   |   |   |--- class: able
+|   |   |   |   |   |--- maximum_smplx_motion >  0.34
+|   |   |   |   |   |   |--- mean_2d_motion <= -0.19
+|   |   |   |   |   |   |   |--- class: action
+|   |   |   |   |   |   |--- mean_2d_motion >  -0.19
+|   |   |   |   |   |   |   |--- class: address
+|   |   |   |   |--- std_2d_motion >  0.13
+|   |   |   |   |   |--- mean_keypoint_confidence <= 0.45
+|   |   |   |   |   |   |--- minimum_keypoint_confidence <= -0.48
+|   |   |   |   |   |   |   |--- mean_smplx_motion <= 0.66
+|   |   |   |   |   |   |   |   |--- class: again
+|   |   |   |   |   |   |   |--- mean_smplx_motion >  0.66
+|   |   |   |   |   |   |   |   |--- class: about
+|   |   |   |   |   |   |--- minimum_keypoint_confidence >  -0.48
+|   |   |   |   |   |   |   |--- class: arrive
+|   |   |   |   |   |--- mean_keypoint_confidence >  0.45
+|   |   |   |   |   |   |--- class: agreement
+|   |   |--- mean_smplx_value >  -0.66
+|   |   |   |--- std_smplx_value <= 0.11
+|   |   |   |   |--- minimum_keypoint_confidence <= -0.45
+|   |   |   |   |   |--- left_hand_valid_ratio <= 0.54
+|   |   |   |   |   |   |--- minimum_keypoint_confidence <= -0.52
+|   |   |   |   |   |   |   |--- class: actor
+|   |   |   |   |   |   |--- minimum_keypoint_confidence >  -0.52
+|   |   |   |   |   |   |   |--- class: able
+|   |   |   |   |   |--- left_hand_valid_ratio >  0.54
+|   |   |   |   |   |   |--- maximum_2d_motion <= -0.17
+|   |   |   |   |   |   |   |--- class: add
+|   |   |   |   |   |   |--- maximum_2d_motion >  -0.17
+|   |   |   |   |   |   |   |--- minimum_keypoint_confidence <= -0.50
+|   |   |   |   |   |   |   |   |--- class: across
+|   |   |   |   |   |   |   |--- minimum_keypoint_confidence >  -0.50
+|   |   |   |   |   |   |   |   |--- class: attention
+|   |   |   |   |--- minimum_keypoint_confidence >  -0.45
+|   |   |   |   |   |--- minimum_keypoint_confidence <= 1.43
+|   |   |   |   |   |   |--- minimum_keypoint_confidence <= 0.35
+|   |   |   |   |   |   |   |--- class: about
+|   |   |   |   |   |   |--- minimum_keypoint_confidence >  0.35
+|   |   |   |   |   |   |   |--- class: attract
+|   |   |   |   |   |--- minimum_keypoint_confidence >  1.43
+|   |   |   |   |   |   |--- maximum_smplx_motion <= -0.85
+|   |   |   |   |   |   |   |--- class: able
+|   |   |   |   |   |   |--- maximum_smplx_motion >  -0.85
+|   |   |   |   |   |   |   |--- class: above
+|   |   |   |--- std_smplx_value >  0.11
+|   |   |   |   |--- mean_smplx_value <= -0.26
+|   |   |   |   |   |--- maximum_smplx_motion <= -0.43
+|   |   |   |   |   |   |--- class: assistant
+|   |   |   |   |   |--- maximum_smplx_motion >  -0.43
+|   |   |   |   |   |   |--- std_smplx_value <= 0.57
+|   |   |   |   |   |   |   |--- class: angle
+|   |   |   |   |   |   |--- std_smplx_value >  0.57
+|   |   |   |   |   |   |   |--- maximum_smplx_motion <= 0.51
+|   |   |   |   |   |   |   |   |--- class: accomplish
+|   |   |   |   |   |   |   |--- maximum_smplx_motion >  0.51
+|   |   |   |   |   |   |   |   |--- class: angry
+|   |   |   |   |--- mean_smplx_value >  -0.26
+|   |   |   |   |   |--- frame_count <= -0.30
+|   |   |   |   |   |   |--- maximum_smplx_motion <= 0.23
+|   |   |   |   |   |   |   |--- class: accept
+|   |   |   |   |   |   |--- maximum_smplx_motion >  0.23
+|   |   |   |   |   |   |   |--- class: angel
+|   |   |   |   |   |--- frame_count >  -0.30
+|   |   |   |   |   |   |--- frame_count <= 0.41
+|   |   |   |   |   |   |   |--- class: action
+|   |   |   |   |   |   |--- frame_count >  0.41
+|   |   |   |   |   |   |   |--- class: america
+|--- mean_smplx_value >  0.13
+|   |--- std_smplx_value <= 0.42
+|   |   |--- mean_keypoint_confidence <= -0.07
+|   |   |   |--- mean_smplx_value <= 0.91
+|   |   |   |   |--- mean_smplx_motion <= -0.43
+|   |   |   |   |   |--- mean_keypoint_confidence <= -1.16
+|   |   |   |   |   |   |--- std_smplx_value <= -0.81
+|   |   |   |   |   |   |   |--- class: aunt
+|   |   |   |   |   |   |--- std_smplx_value >  -0.81
+|   |   |   |   |   |   |   |--- class: a
+|   |   |   |   |   |--- mean_keypoint_confidence >  -1.16
+|   |   |   |   |   |   |--- right_hand_valid_ratio <= 0.53
+|   |   |   |   |   |   |   |--- class: apartment
+|   |   |   |   |   |   |--- right_hand_valid_ratio >  0.53
+|   |   |   |   |   |   |   |--- class: adjective
+|   |   |   |   |--- mean_smplx_motion >  -0.43
+|   |   |   |   |   |--- frame_count <= -0.24
+|   |   |   |   |   |   |--- frame_count <= -0.51
+|   |   |   |   |   |   |   |--- left_hand_valid_ratio <= -0.82
+|   |   |   |   |   |   |   |   |--- class: age
+|   |   |   |   |   |   |   |--- left_hand_valid_ratio >  -0.82
+|   |   |   |   |   |   |   |   |--- class: accent
+|   |   |   |   |   |   |--- frame_count >  -0.51
+|   |   |   |   |   |   |   |--- class: all
+|   |   |   |   |   |--- frame_count >  -0.24
+|   |   |   |   |   |   |--- mean_keypoint_confidence <= -0.69
+|   |   |   |   |   |   |   |--- class: any
+|   |   |   |   |   |   |--- mean_keypoint_confidence >  -0.69
+|   |   |   |   |   |   |   |--- class: affect
+|   |   |   |--- mean_smplx_value >  0.91
+|   |   |   |   |--- std_smplx_value <= -0.20
+|   |   |   |   |   |--- mean_keypoint_confidence <= -0.77
+|   |   |   |   |   |   |--- mean_smplx_motion <= -1.04
+|   |   |   |   |   |   |   |--- class: aunt
+|   |   |   |   |   |   |--- mean_smplx_motion >  -1.04
+|   |   |   |   |   |   |   |--- class: apple
+|   |   |   |   |   |--- mean_keypoint_confidence >  -0.77
+|   |   |   |   |   |   |--- mean_2d_motion <= -0.75
+|   |   |   |   |   |   |   |--- class: attitude
+|   |   |   |   |   |   |--- mean_2d_motion >  -0.75
+|   |   |   |   |   |   |   |--- class: aid
+|   |   |   |   |--- std_smplx_value >  -0.20
+|   |   |   |   |   |--- std_smplx_value <= 0.21
+|   |   |   |   |   |   |--- maximum_2d_motion <= -0.09
+|   |   |   |   |   |   |   |--- class: apartment
+|   |   |   |   |   |   |--- maximum_2d_motion >  -0.09
+|   |   |   |   |   |   |   |--- class: always
+|   |   |   |   |   |--- std_smplx_value >  0.21
+|   |   |   |   |   |   |--- mean_2d_motion <= -0.72
+|   |   |   |   |   |   |   |--- class: always
+|   |   |   |   |   |   |--- mean_2d_motion >  -0.72
+|   |   |   |   |   |   |   |--- class: any
+|   |   |--- mean_keypoint_confidence >  -0.07
+|   |   |   |--- maximum_2d_motion <= -0.40
+|   |   |   |   |--- mean_keypoint_confidence <= 1.26
+|   |   |   |   |   |--- mean_smplx_motion <= -0.45
+|   |   |   |   |   |   |--- class: assist
+|   |   |   |   |   |--- mean_smplx_motion >  -0.45
+|   |   |   |   |   |   |--- class: attorney
+|   |   |   |   |--- mean_keypoint_confidence >  1.26
+|   |   |   |   |   |--- class: alarm
+|   |   |   |--- maximum_2d_motion >  -0.40
+|   |   |   |   |--- frame_count <= 0.16
+|   |   |   |   |   |--- class: australia
+|   |   |   |   |--- frame_count >  0.16
+|   |   |   |   |   |--- class: art
+|   |--- std_smplx_value >  0.42
+|   |   |--- mean_smplx_motion <= 0.37
+|   |   |   |--- mean_smplx_value <= 0.99
+|   |   |   |   |--- mean_keypoint_confidence <= -0.31
+|   |   |   |   |   |--- maximum_2d_motion <= -0.09
+|   |   |   |   |   |   |--- mean_smplx_motion <= -0.39
+|   |   |   |   |   |   |   |--- class: and
+|   |   |   |   |   |   |--- mean_smplx_motion >  -0.39
+|   |   |   |   |   |   |   |--- class: against
+|   |   |   |   |   |--- maximum_2d_motion >  -0.09
+|   |   |   |   |   |   |--- mean_smplx_motion <= -0.18
+|   |   |   |   |   |   |   |--- class: abdomen
+|   |   |   |   |   |   |--- mean_smplx_motion >  -0.18
+|   |   |   |   |   |   |   |--- class: accident
+|   |   |   |   |--- mean_keypoint_confidence >  -0.31
+|   |   |   |   |   |--- std_2d_motion <= -1.15
+|   |   |   |   |   |   |--- std_smplx_value <= 0.76
+|   |   |   |   |   |   |   |--- class: airplane
+|   |   |   |   |   |   |--- std_smplx_value >  0.76
+|   |   |   |   |   |   |   |--- class: actor
+|   |   |   |   |   |--- std_2d_motion >  -1.15
+|   |   |   |   |   |   |--- frame_count <= 0.49
+|   |   |   |   |   |   |   |--- mean_smplx_value <= 0.22
+|   |   |   |   |   |   |   |   |--- class: appreciate
+|   |   |   |   |   |   |   |--- mean_smplx_value >  0.22
+|   |   |   |   |   |   |   |   |--- class: across
+|   |   |   |   |   |   |--- frame_count >  0.49
+|   |   |   |   |   |   |   |--- class: anatomy
+|   |   |   |--- mean_smplx_value >  0.99
+|   |   |   |   |--- frame_count <= 0.06
+|   |   |   |   |   |--- std_smplx_value <= 0.72
+|   |   |   |   |   |   |--- class: alarm
+|   |   |   |   |   |--- std_smplx_value >  0.72
+|   |   |   |   |   |   |--- mean_smplx_motion <= -0.19
+|   |   |   |   |   |   |   |--- class: audiology
+|   |   |   |   |   |   |--- mean_smplx_motion >  -0.19
+|   |   |   |   |   |   |   |--- class: alcohol
+|   |   |   |   |--- frame_count >  0.06
+|   |   |   |   |   |--- mean_smplx_value <= 1.29
+|   |   |   |   |   |   |--- class: able
+|   |   |   |   |   |--- mean_smplx_value >  1.29
+|   |   |   |   |   |   |--- class: apple
+|   |   |--- mean_smplx_motion >  0.37
+|   |   |   |--- maximum_2d_motion <= -0.13
+|   |   |   |   |--- minimum_keypoint_confidence <= -0.51
+|   |   |   |   |   |--- minimum_keypoint_confidence <= -0.53
+|   |   |   |   |   |   |--- class: angel
+|   |   |   |   |   |--- minimum_keypoint_confidence >  -0.53
+|   |   |   |   |   |   |--- class: accept
+|   |   |   |   |--- minimum_keypoint_confidence >  -0.51
+|   |   |   |   |   |--- maximum_2d_motion <= -0.40
+|   |   |   |   |   |   |--- mean_2d_motion <= -1.03
+|   |   |   |   |   |   |   |--- class: accomplish
+|   |   |   |   |   |   |--- mean_2d_motion >  -1.03
+|   |   |   |   |   |   |   |--- class: active
+|   |   |   |   |   |--- maximum_2d_motion >  -0.40
+|   |   |   |   |   |   |--- mean_smplx_value <= 0.71
+|   |   |   |   |   |   |   |--- class: advanced
+|   |   |   |   |   |   |--- mean_smplx_value >  0.71
+|   |   |   |   |   |   |   |--- class: australia
+|   |   |   |--- maximum_2d_motion >  -0.13
+|   |   |   |   |--- frame_count <= 0.06
+|   |   |   |   |   |--- class: accent
+|   |   |   |   |--- frame_count >  0.06
+|   |   |   |   |   |--- mean_keypoint_confidence <= -0.19
+|   |   |   |   |   |   |--- class: active
+|   |   |   |   |   |--- mean_keypoint_confidence >  -0.19
+|   |   |   |   |   |   |--- class: author

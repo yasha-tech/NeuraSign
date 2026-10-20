@@ -1,0 +1,16 @@
+{
+    "dataset": "Kaggle ASL",
+    "model": "Gaussian Naive Bayes",
+    "best_prior_type": "Empirical",
+    "best_var_smoothing": 1e-05,
+    "validation_accuracy": 0.8694110391612704,
+    "validation_macro_f1": 0.8313701203866964,
+    "test_accuracy": 0.8701122486739854,
+    "test_macro_precision": 0.7976568420800291,
+    "test_macro_recall": 0.885543828054792,
+    "test_macro_f1": 0.8307983646246878,
+    "test_weighted_f1": 0.8713007189128554,
+    "training_records": 51879,
+    "validation_records": 12972,
+    "testing_records": 16214
+}

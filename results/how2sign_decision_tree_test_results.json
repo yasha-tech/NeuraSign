@@ -1,0 +1,29 @@
+{
+    "dataset": "How2Sign",
+    "algorithm": "Decision Tree",
+    "criterion": "entropy",
+    "splitting_method": "information gain",
+    "best_max_depth": 10,
+    "best_min_samples_leaf": 25,
+    "validation_accuracy": 0.7226945716154349,
+    "validation_macro_f1": 0.719627660049574,
+    "test_accuracy": 0.7298937784522003,
+    "test_macro_precision": 0.7248631540578371,
+    "test_macro_recall": 0.7264851455125269,
+    "test_macro_f1": 0.7254167086770259,
+    "test_weighted_f1": 0.7283484256081268,
+    "tree_depth": 10,
+    "tree_nodes": 703,
+    "training_records": 30932,
+    "validation_records": 1529,
+    "testing_records": 1977,
+    "features": [
+        "word_count",
+        "character_count",
+        "average_word_length",
+        "unique_word_ratio",
+        "punctuation_count",
+        "question_mark_count",
+        "digit_count"
+    ]
+}
