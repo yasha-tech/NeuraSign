@@ -25,7 +25,8 @@ function predict(m,x){
  return m.labels[node.prediction]
  }
  let scores
- if(m.mu)scores=m.mu.map((a,i)=>Math.log(m.prior[i])-.5*a.reduce((s,n,j)=>s+Math.log(m.variance[i][j])+(z[j]-n)**2/m.variance[i][j],0))
+ if(m.linear){const n=Math.hypot(...z)||1;scores=m.linear.map((v,i)=>dot(z,v)/n+m.bias[i])}
+ else if(m.mu)scores=m.mu.map((a,i)=>Math.log(m.prior[i])-.5*a.reduce((s,n,j)=>s+Math.log(m.variance[i][j])+(z[j]-n)**2/m.variance[i][j],0))
  else{
  const norm=Math.hypot(...z)||1
  scores=m.labels.map(()=>0)
@@ -59,3 +60,4 @@ function summarize(frames){
  if(!x.every(Number.isFinite)||x[774]<.5||Math.max(x[775],x[776])<.2)throw Error('Keep your shoulders and hands in view and try again.')
  return combined(x)
 }
+

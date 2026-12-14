@@ -1,4 +1,10 @@
 const $=id=>document.getElementById(id),words=Object.keys(lessons),cap=w=>w[0]+w.slice(1).toLowerCase()
+const activeModels=()=>$('scope').value==='100'?expanded.models:classifiers.citizen20
+const vocabulary=()=>activeModels().SVM.labels
+if(typeof expanded==='undefined'){
+ scope.value='20';scope.options[0].disabled=true
+ document.querySelector('#Home .grid article:last-child h2').textContent='Compare 17 runs'
+}else benchmarks.push(...expanded.report)
 const pages=['Home','Learn','Recognize','Quiz','Analyze','Dashboard']
 let current='Home',quiz=[],step=0,points=0,answered=false,stream,url,token=0,busy=false,timer,engine,output
 const video=$('video')
@@ -23,17 +29,24 @@ function lesson(w){
  selected=w
  $('lesson').textContent=cap(w)
  const [href,id]=lessons[w]
- $('film').innerHTML=id?'<iframe title="Sign demonstration" src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0" allowfullscreen></iframe>':''
- $('links').innerHTML='<a href="'+href+'" target="_blank" rel="noopener">Open the Lifeprint lesson ↗</a><small>ASL University · Bill Vicars. Use the lesson link if the video is unavailable.</small>'
+ $('film').innerHTML=id?'<iframe title="Sign demonstration" src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0" allowfullscreen></iframe>':'<p>This sign has an external lesson. Open it to see the demonstration.</p>'
+ $('links').innerHTML='<a href="'+href+'" target="_blank" rel="noopener">Open the Lifeprint lesson ↗</a><small>ASL University · Bill Vicars. Use the lesson link for images or if no video is available.</small>'
  for(const b of $('words').children)b.classList.toggle('active',b.dataset.word===w)
 }
 for(const w of words){
  const b=document.createElement('button');b.textContent=cap(w);b.dataset.word=w;b.onclick=()=>lesson(w);$('words').append(b)
 }
 $('search').oninput=e=>{for(const b of $('words').children)b.hidden=!b.dataset.word.includes(e.target.value.trim().toUpperCase())}
-$('supported').textContent=words.map(cap).join(' · ')
+function refreshScope(){
+ const list=vocabulary()
+ $('supported').textContent=list.map(cap).join(' · ')
+ const row=benchmarks.find(r=>r.dataset==='citizen'+list.length&&r.model==='SVM')
+ $('scopeInfo').textContent='SVM test accuracy '+(100*row.accuracy).toFixed(2)+'% across '+row.test+' held-out clips. Changing vocabulary resets the quiz.'
+}
+$('scope').onchange=()=>{quiz=[];refreshScope();go(current)}
+refreshScope()
 function reset(){
- quiz=[...words];for(let i=quiz.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[quiz[i],quiz[j]]=[quiz[j],quiz[i]]}
+ quiz=[...vocabulary()];for(let i=quiz.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[quiz[i],quiz[j]]=[quiz[j],quiz[i]]}
  quiz=quiz.slice(0,5);step=points=0;answered=false;showRound()
 }
 function showRound(){
@@ -45,7 +58,7 @@ $('reset').onclick=()=>{stopCamera();$('answer').textContent='';$('votes').repla
 $('hint').onclick=()=>window.open(lessons[quiz[step]][0],'_blank','noopener')
 $('advance').onclick=()=>{if(!answered||step===4||busy)return;step++;answered=false;$('answer').textContent='';$('votes').replaceChildren();showRound()}
 function classify(x){
- const res=Object.entries(classifiers.citizen20).map(([k,m])=>[k,predict(m,x)])
+ const res=Object.entries(activeModels()).map(([k,m])=>[k,predict(m,x)])
  const label=Object.fromEntries(res).SVM
  $('votes').innerHTML=res.map(([k,v])=>'<div class="word">'+(k==='NB'?'Naive Bayes':k)+'<b>'+v+'</b></div>').join('')
  let msg=label
@@ -145,8 +158,8 @@ function analyze(){
  $('textOutput').innerHTML=n?[['Complexity','aslg_pc12',[n,l,p,+!!q]],['Gloss length','kaggle_asl',[n,l,l/n,p,q,d]],['Duration','how2sign',[n,l]]].map(([label,key,x])=>'<div class="word">'+label+'<b>'+predict(classifiers[key].ID3,x)+'</b></div>').join('')+'<p>Three ID3 estimates. How2Sign duration bands use 3.67 and 7.25 seconds as cutoffs.</p>':''
 }
 $('sentence').oninput=analyze;analyze()
-const titles={aslg_pc12:'ASLG-PC12',kaggle_asl:'Kaggle ASL',how2sign:'How2Sign',signavatars_wlasl:'SignAvatars',citizen20:'ASL Citizen 20'}
-const notes={aslg_pc12:'English counts → gloss complexity. Grouped feature vectors.',kaggle_asl:'English length and punctuation → gloss length. Grouped English text.',how2sign:'Transcript features → duration. Disjoint source videos.',signavatars_wlasl:'Temporal pose features → 124 sign labels. Supplied splits.',citizen20:'Body and hand landmarks → 20 signs. Disjoint signers.'}
+const titles={aslg_pc12:'ASLG-PC12',kaggle_asl:'Kaggle ASL',how2sign:'How2Sign',signavatars_wlasl:'SignAvatars',citizen100:'ASL Citizen 100',citizen20:'ASL Citizen 20'}
+const notes={aslg_pc12:'English counts → gloss complexity. Grouped feature vectors.',kaggle_asl:'English length and punctuation → gloss length. Grouped English text.',how2sign:'Transcript features → duration. Disjoint source videos.',signavatars_wlasl:'Temporal pose features → 124 sign labels. Supplied splits.',citizen100:'100 isolated signs. Shoulder-normalized landmarks and hand geometry. Signers are separate across splits.',citizen20:'Body and hand landmarks → 20 signs. Disjoint signers.'}
 const table=(headers,rows)=>'<table><tr>'+headers.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+rows.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</table>'
 $('scores').innerHTML=table(['Dataset','Model','Fit','Test','Train acc.','Test acc.','Precision','Recall','F1'],benchmarks.map(r=>[titles[r.dataset],r.model,r.train,r.test,...['trainAccuracy','accuracy','precision','recall','f1'].map(k=>(100*r[k]).toFixed(2)+'%')]))
 benchmarks.forEach((r,i)=>$('which').add(new Option(titles[r.dataset]+' · '+r.model,i)))
@@ -155,6 +168,7 @@ function matrix(){
  $('features').textContent=notes[r.dataset]
  $('matrix').innerHTML=table(['Actual',...r.labels],r.matrix.map((a,i)=>[r.labels[i],...a.map((n,j)=>n?'<b style="color:'+(i===j?'green':'#ae4b22')+'">'+n+'</b>':'·')]))
 }
-$('which').value=benchmarks.findIndex(r=>r.dataset==='citizen20'&&r.model==='SVM')
+$('which').value=benchmarks.findIndex(r=>r.dataset==='citizen'+vocabulary().length&&r.model==='SVM')
 $('which').onchange=matrix;matrix();go(location.hash.slice(1)||'Home')
+
 
