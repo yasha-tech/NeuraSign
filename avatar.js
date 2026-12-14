@@ -20,7 +20,7 @@ function presenterHand(a,key){
  g.drawImage(handSheet,x,y,410,height+26,x-cx,-height,410,height+26)
  g.restore()
 }
-portrait.onload=()=>render()
+portrait.onload=()=>{if(typeof render==="function")render()}
 portrait.src='presenter.png'
 const skin='#e9a685',shadow='#a4604e'
 function oval(x,y,w,h,color,tilt=0){
@@ -104,6 +104,7 @@ function hand(p,letter){
 }
 const idle=[[0,-.7,0],[.5,0,0],[-.5,0,0],[.69,.84,0],[-.69,.84,0],[.56,1.61,0],[-.56,1.61,0]]
 function draw(frame,letter,t,following){
+ if(window.signRig){signRig(frame,letter,t,following);return}
  g.clearRect(0,0,1100,850)
  const pts=(frame||idle).map(([x,y])=>[550+x*279,380+y*267])
  const arms=[0,1].map(i=>{

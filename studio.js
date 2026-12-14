@@ -96,3 +96,5 @@ portrait.addEventListener('load',()=>{if(current==='Home')paint(true)})
 handSheet.onload=()=>{if(current==='Home')paint(!live);else render()}
 handSheet.src='hands.png'
 prepareStudio();requestAnimationFrame(loop)
+
+startPresenter().then(()=>$('rigStatus').textContent='3D presenter').catch(e=>{window.signRig=null;$('rigStatus').textContent='2D preview';console.warn('3D unavailable',e)})
