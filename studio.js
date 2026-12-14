@@ -1,4 +1,3 @@
-const mix=(a,b,t)=>a.map((p,i)=>p.map((x,j)=>x+(b[i][j]-x)*t))
 const ease=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)}
 const gestures='MAN WOMAN FATHER MOTHER HELLO HI I ME YOU MY YOUR LOVE WATER PLEASE THANKYOU THANKS YES HAPPY SORRY HELP NAME BOOK SCHOOL GOOD MORE EAT FRIEND WORK'.split(' ')
 function pose(w,t){
@@ -8,11 +7,7 @@ function pose(w,t){
  f.hands[i]={r,k,h}
  const s=i?1:-1,P=(a,c)=>[(a-550)/279,(c-380)/267,-1-i]
  f[3+i]=P(550-s*(190+Math.max(0,400-y)*.29),Math.min(750,y+188));f[5+i]=P(x,y)
- const points=k==='5'||k==='flat'?openFingers:letterPose(k,0).map(([a,c])=>[(a-300)/1.35,(c-415)/1.35])
- points.forEach(([a,c],j)=>{
- a*=s*(j<5?1:k==='5'?1.5:k==='flat'?.78:1)
- f[7+i*21+j]=P(x+a*Math.cos(r)-h*c*Math.sin(r),y+a*Math.sin(r)+h*c*Math.cos(r))
- })
+
  }
  const R=(...p)=>arm(1,...p),L=(...p)=>arm(0,...p)
  L(751,875,3,'flat');R(349,875,3,'flat')
@@ -41,6 +36,7 @@ function pose(w,t){
  case 'FRIEND':R(463,533-50*v,1,'X');L(637,533+50*v,-1,'X');break
  case 'WORK':R(491,440+68*b,1,'S');L(610,553,-1,'S');break
  }
+ f.word=w
  return f
 }
 let parts=[],ms=0,total=0,live=false,stamp=0,active=-1
@@ -65,22 +61,15 @@ function paint(preview=false){
  if(active!==i){parts[active]?.chip.classList.remove('now');q.chip.classList.add('now');active=i}
  const t=preview ? .25 : Math.min(1,(ms-q.start)/q.len)
  let frame=q.l?null:pose(q.w,t)
+ if(frame)frame.first=i===0
  const next=parts[i+1]
- if(frame&&next&&!next.l&&t>.78){
- const dest=pose(next.w,0),u=ease((t-.78)/.22)
- const hands=frame.hands.map((a,j)=>{
- const b=dest.hands[j],delta=b.r-a.r
- return {k:u<.5?a.k:b.k,r:a.r+u*Math.atan2(Math.sin(delta),Math.cos(delta)),h:a.h+(b.h-a.h)*u}
- })
- frame=Object.assign(mix(frame,dest,u),{hands})
- }
- draw(frame,q.l,t,next?.l)
+ draw(frame,q.l,t,next)
  $('caption').textContent=q.l?q.w+' · '+q.l:q.chip.textContent
  $('toggle').textContent=live?'Ⅱ':'▶';$('timeline').value=1000*ms/total
 }
 function loop(now){
  if(current!=='Home')live=false
- if(live&&!document.hidden){ms=Math.min(total,ms+Math.min(90,now-stamp)*Number($('rate').value));if(ms===total)live=false;paint()}
+ if(live&&window.signRig&&!document.hidden){ms=Math.min(total,ms+Math.min(90,now-stamp)*Number($('rate').value));if(ms===total)live=false;paint()}
  stamp=now;requestAnimationFrame(loop)
 }
 $('show').onclick=()=>{prepareStudio(true);$('stage').scrollIntoView({block:'nearest'})}
@@ -92,9 +81,17 @@ for(const text of ['Man','I love you','Water please','Hello friend','Thank you']
  const b=document.createElement('button');b.textContent=text;b.onclick=()=>example(text);$('examples').append(b)
 }
 $('dictionary').textContent=gestures.join(' · ')
-portrait.addEventListener('load',()=>{if(current==='Home')paint(true)})
-handSheet.onload=()=>{if(current==='Home')paint(!live);else render()}
-handSheet.src='hands.png'
 prepareStudio();requestAnimationFrame(loop)
-
-startPresenter().then(()=>$('rigStatus').textContent='3D presenter').catch(e=>{window.signRig=null;$('rigStatus').textContent='2D preview';console.warn('3D unavailable',e)})
+$('play').disabled=true
+function unavailable(e){
+ window.signRig=null
+ presenterMessage='3D unavailable. Enable WebGL and reload.'
+ $('rigStatus').textContent=presenterMessage
+ $('play').disabled=true
+ draw()
+ console.warn('3D unavailable',e)
+}
+startPresenter().then(()=>{
+ $('rigStatus').textContent='3D presenter'
+ $('play').disabled=false
+}).catch(unavailable)

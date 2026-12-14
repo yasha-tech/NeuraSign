@@ -154,7 +154,7 @@ function render(){if(current==='Analyze')draw(null,$('letter').textContent||'A',
 $('play').onclick=()=>{
  clearInterval(timer);const letters=$('spell').value.toUpperCase().replace(/[^A-Z]/g,'')
  if(!letters){$('letter').textContent='Enter English letters';return}
- let i=0;timer=setInterval(()=>{const j=Math.floor(i/20);$('letter').textContent=letters[j];draw(null,letters[j],i%20/20,null);if(++i>=letters.length*20)clearInterval(timer)},45)
+ let i=0;timer=setInterval(()=>{const j=Math.floor(i/20);$('letter').textContent=letters[j];draw(null,letters[j],i%20/20,letters[j+1]);if(++i>=letters.length*20)clearInterval(timer)},45)
 }
 function analyze(){
  const t=$('sentence').value.trim(),n=t?t.split(/\s+/).length:0,l=t.length,p=(t.match(/[!-/:-@\[-`{-~]/g)||[]).length,q=(t.match(/\?/g)||[]).length,d=(t.match(/\d/g)||[]).length
