@@ -1,0 +1,160 @@
+const $=id=>document.getElementById(id),words=Object.keys(lessons),cap=w=>w[0]+w.slice(1).toLowerCase()
+const pages=['Home','Learn','Recognize','Quiz','Analyze','Dashboard']
+let current='Home',quiz=[],step=0,points=0,answered=false,stream,url,token=0,busy=false,timer,engine,output
+const video=$('video')
+for(const key of pages){
+ const b=document.createElement('button');b.textContent=key;b.onclick=()=>go(key);$('nav').append(b)
+}
+function go(key){
+ if(!pages.includes(key))key='Home'
+ stopCamera();clearInterval(timer);$('film').replaceChildren()
+ current=key;if(location.protocol!=='file:')history.replaceState(null,'',location.pathname+'#'+key)
+ for(const s of document.querySelectorAll('section'))s.hidden=s.id!==(['Quiz','Recognize'].includes(key)?'camera':key)
+ for(const b of $('nav').children)b.classList.toggle('active',b.textContent===key)
+ $('challenge').hidden=key!=='Quiz';$('heading').textContent=key==='Quiz'?'Practice quiz':'Sign recognition'
+ $('answer').textContent='';$('votes').replaceChildren()
+ if(key==='Learn')lesson(selected)
+ if(key==='Quiz'){if(!quiz.length)reset();else showRound()}
+ if(key==='Analyze')render()
+ window.scrollTo(0,0)
+}
+let selected='WATER'
+function lesson(w){
+ selected=w
+ $('lesson').textContent=cap(w)
+ const [href,id]=lessons[w]
+ $('film').innerHTML=id?'<iframe title="Sign demonstration" src="https://www.youtube-nocookie.com/embed/'+id+'?rel=0" allowfullscreen></iframe>':''
+ $('links').innerHTML='<a href="'+href+'" target="_blank" rel="noopener">Open the Lifeprint lesson ↗</a><small>ASL University · Bill Vicars. Use the lesson link if the video is unavailable.</small>'
+ for(const b of $('words').children)b.classList.toggle('active',b.dataset.word===w)
+}
+for(const w of words){
+ const b=document.createElement('button');b.textContent=cap(w);b.dataset.word=w;b.onclick=()=>lesson(w);$('words').append(b)
+}
+$('search').oninput=e=>{for(const b of $('words').children)b.hidden=!b.dataset.word.includes(e.target.value.trim().toUpperCase())}
+$('supported').textContent=words.map(cap).join(' · ')
+function reset(){
+ quiz=[...words];for(let i=quiz.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[quiz[i],quiz[j]]=[quiz[j],quiz[i]]}
+ quiz=quiz.slice(0,5);step=points=0;answered=false;showRound()
+}
+function showRound(){
+ $('target').textContent=quiz[step];$('round').textContent='Sign '+(step+1)+' of 5'
+ $('points').textContent='Score '+points+' / 5';$('advance').disabled=!answered||step===4
+ if(step===4&&answered)$('round').textContent='Round complete'
+}
+$('reset').onclick=()=>{stopCamera();$('answer').textContent='';$('votes').replaceChildren();reset()}
+$('hint').onclick=()=>window.open(lessons[quiz[step]][0],'_blank','noopener')
+$('advance').onclick=()=>{if(!answered||step===4||busy)return;step++;answered=false;$('answer').textContent='';$('votes').replaceChildren();showRound()}
+function classify(x){
+ const res=Object.entries(classifiers.citizen20).map(([k,m])=>[k,predict(m,x)])
+ const label=Object.fromEntries(res).SVM
+ $('votes').innerHTML=res.map(([k,v])=>'<div class="word">'+(k==='NB'?'Naive Bayes':k)+'<b>'+v+'</b></div>').join('')
+ let msg=label
+ if(current==='Quiz'){
+ const ok=label===quiz[step]
+ if(!answered){points+=Number(ok);answered=true;showRound();msg=(ok?'Match · ':'Different sign · ')+label}
+ else msg='Practice only · '+label
+ }
+ $('answer').textContent=msg;$('answer').className='score'
+}
+function state(s){$('status').textContent=s}
+function lock(value){
+ busy=value;$('record').disabled=busy||!stream;$('enable').disabled=$('upload').disabled=busy
+ $('advance').disabled=busy||!answered||step===4
+}
+function stopCamera(){
+ token++;stream?.getTracks().forEach(t=>t.stop());stream=null
+ if(url)URL.revokeObjectURL(url)
+ url=null;video.pause();video.srcObject=null;video.removeAttribute('src');video.load();$('upload').value=''
+ lock(false);state('Frame both shoulders and hands. Use good lighting.')
+}
+$('stop').onclick=stopCamera
+window.addEventListener('pagehide',stopCamera)
+$('enable').onclick=async()=>{
+ stopCamera();const id=token;lock(true)
+ try{
+ const media=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user'},audio:false})
+ if(id!==token){media.getTracks().forEach(t=>t.stop());return}
+ stream=media;video.srcObject=media;video.controls=false;await video.play();state('Ready. Press Record and perform one sign.')
+ }catch(e){if(id===token)state('Camera unavailable. Allow camera access or upload a clip.')}
+ finally{if(id===token)lock(false)}
+}
+const wait=ms=>new Promise(r=>setTimeout(r,ms))
+async function init(){
+ if(engine)return
+ const base='https://cdn.jsdelivr.net/npm/@mediapipe/holistic@0.5.1675471629/'
+ if(!window.Holistic)await new Promise((resolve,reject)=>{
+ const s=document.createElement('script');s.src=base+'holistic.js';s.onload=resolve;s.onerror=()=>reject(Error('MediaPipe unavailable. Check your connection.'));document.head.append(s)
+ })
+ const h=new Holistic({locateFile:f=>base+f})
+ h.setOptions({modelComplexity:1,smoothLandmarks:true,selfieMode:false,enableSegmentation:false,refineFaceLandmarks:false})
+ h.onResults(r=>{output=structuredClone({poseLandmarks:r.poseLandmarks,leftHandLandmarks:r.leftHandLandmarks,rightHandLandmarks:r.rightHandLandmarks})})
+ await h.initialize();engine=h
+}
+function event(name){
+ return new Promise((resolve,reject)=>{
+ const finish=e=>{clearTimeout(timeout);video.removeEventListener(name,finish);video.removeEventListener('error',finish);if(e?.type===name)resolve();else reject(Error('Cannot read clip. Try a short MP4 or WebM.'))}
+ const timeout=setTimeout(finish,10000)
+ video.addEventListener(name,finish);video.addEventListener('error',finish)
+ })
+}
+async function run(file){
+ if(busy)return
+ if(file)stopCamera()
+ const id=token,frames=[],results=[]
+ lock(true);$('votes').replaceChildren();$('answer').textContent=''
+ try{
+ if(file){
+ url=URL.createObjectURL(file);video.controls=false
+ const loaded=event('loadeddata');video.src=url;await loaded
+ if(!Number.isFinite(video.duration)||video.duration>30)throw Error('Use a clip of up to 30 seconds with a known duration.')
+ }else{
+ for(let i=3;i;i--){if(id!==token)return;state('Start in '+i+'…');await wait(1000)}
+ }
+ for(let i=0;i<20;i++){
+ if(id!==token)return
+ if(file){const seek=event('seeked');video.currentTime=(video.duration-.001)*(i+.5)/20;await seek}
+ else state('Recording · '+(i+1)+' / 20')
+ if(id!==token)return
+ const f=document.createElement('canvas');f.width=Math.min(video.videoWidth,720);f.height=Math.round(f.width*video.videoHeight/video.videoWidth)
+ f.getContext('2d').drawImage(video,0,0,f.width,f.height);frames.push(f)
+ if(!file)await wait(150)
+ }
+ state('Loading hand tracking…');await init()
+ if(id!==token)return
+ await engine.reset()
+ for(const f of frames){
+ if(id!==token)return
+ state('Analyzing frame '+(results.length+1)+' / 20');output=null
+ await engine.send({image:f});results.push(output||{})
+ }
+ if(id===token){classify(summarize(results));state('Complete · 20 frames processed locally.')}
+ }catch(e){if(id===token)state(e.message||'Tracking failed. Try again.')}
+ finally{if(id===token){video.controls=!!file;lock(false)}}
+}
+$('record').onclick=()=>run()
+$('upload').onchange=e=>{const file=e.target.files[0];if(file)run(file)}
+function render(){draw(null,$('letter').textContent||'A',.5,null)}
+$('play').onclick=()=>{
+ clearInterval(timer);const letters=$('spell').value.toUpperCase().replace(/[^A-Z]/g,'')
+ if(!letters){$('letter').textContent='Enter English letters';return}
+ let i=0;timer=setInterval(()=>{const j=Math.floor(i/20);$('letter').textContent=letters[j];draw(null,letters[j],i%20/20,null);if(++i>=letters.length*20)clearInterval(timer)},45)
+}
+function analyze(){
+ const t=$('sentence').value.trim(),n=t?t.split(/\s+/).length:0,l=t.length,p=(t.match(/[!-/:-@\[-`{-~]/g)||[]).length,q=(t.match(/\?/g)||[]).length,d=(t.match(/\d/g)||[]).length
+ $('stats').textContent=n+' words · '+l+' characters'
+ $('textOutput').innerHTML=n?[['Complexity','aslg_pc12',[n,l,p,+!!q]],['Gloss length','kaggle_asl',[n,l,l/n,p,q,d]],['Duration','how2sign',[n,l]]].map(([label,key,x])=>'<div class="word">'+label+'<b>'+predict(classifiers[key].ID3,x)+'</b></div>').join('')+'<p>Three ID3 estimates. How2Sign duration bands use 3.67 and 7.25 seconds as cutoffs.</p>':''
+}
+$('sentence').oninput=analyze;analyze()
+const titles={aslg_pc12:'ASLG-PC12',kaggle_asl:'Kaggle ASL',how2sign:'How2Sign',signavatars_wlasl:'SignAvatars',citizen20:'ASL Citizen 20'}
+const notes={aslg_pc12:'English counts → gloss complexity. Grouped feature vectors.',kaggle_asl:'English length and punctuation → gloss length. Grouped English text.',how2sign:'Transcript features → duration. Disjoint source videos.',signavatars_wlasl:'Temporal pose features → 124 sign labels. Supplied splits.',citizen20:'Body and hand landmarks → 20 signs. Disjoint signers.'}
+const table=(headers,rows)=>'<table><tr>'+headers.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+rows.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</table>'
+$('scores').innerHTML=table(['Dataset','Model','Fit','Test','Train acc.','Test acc.','Precision','Recall','F1'],benchmarks.map(r=>[titles[r.dataset],r.model,r.train,r.test,...['trainAccuracy','accuracy','precision','recall','f1'].map(k=>(100*r[k]).toFixed(2)+'%')]))
+benchmarks.forEach((r,i)=>$('which').add(new Option(titles[r.dataset]+' · '+r.model,i)))
+function matrix(){
+ const r=benchmarks[$('which').value]
+ $('features').textContent=notes[r.dataset]
+ $('matrix').innerHTML=table(['Actual',...r.labels],r.matrix.map((a,i)=>[r.labels[i],...a.map((n,j)=>n?'<b style="color:'+(i===j?'green':'#ae4b22')+'">'+n+'</b>':'·')]))
+}
+$('which').value=benchmarks.findIndex(r=>r.dataset==='citizen20'&&r.model==='SVM')
+$('which').onchange=matrix;matrix();go(location.hash.slice(1)||'Home')
+
