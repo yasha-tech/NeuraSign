@@ -7,6 +7,33 @@ async function startPresenter(){
   loadTexture:k=>new T.TextureLoader().loadAsync('data:image/webp;base64,'+humanData[k])
  }))
  await model.setConfig({gender:1,age:.25,weight:.42,hair:'short02',skin:'young_caucasian_male',clothes:['male_elegantsuit01']})
+ if(location.protocol!=='file:'){
+  await portrait.decode()
+  const skinMap=new T.Texture(portrait)
+  skinMap.colorSpace=T.SRGBColorSpace
+  skinMap.needsUpdate=true
+  model.group.traverse(mesh=>{
+   if(!mesh.isSkinnedMesh)return
+   if(mesh.name.startsWith('clothes')){
+    mesh.material.color.set('#97a9d6')
+    return
+   }
+   mesh.material.onBeforeCompile=shader=>{
+    shader.uniforms.presenter={value:skinMap}
+    shader.vertexShader='varying vec3 bindPoint;\n'+shader.vertexShader.replace('#include <begin_vertex>',
+     '#include <begin_vertex>\n bindPoint=position;')
+    shader.fragmentShader='varying vec3 bindPoint; uniform sampler2D presenter;\n'+shader.fragmentShader.replace('#include <opaque_fragment>',`
+     vec2 p=vec2(bindPoint.x,1.81-bindPoint.y)*1500.;
+     float py=p.y<295.?266.+(p.y-295.)*1.29:266.+(p.y-295.)*1.30;
+     float px=512.+p.x*mix(1.29,1.17,smoothstep(320.,450.,p.y));
+     vec4 photo=texture2D(presenter,vec2(px/1024.,1.-py/1536.));
+     float mask=(1.-smoothstep(430.,485.,p.y))*(1.-smoothstep(110.,133.,abs(p.x)));
+     mask*=smoothstep(-.09,-.025,bindPoint.z)*smoothstep(0.,10.,py)*photo.a;
+     outgoingLight=mix(outgoingLight,photo.rgb,mask);
+     #include <opaque_fragment>`)
+   }
+  })
+ }
  const scene=new T.Scene(),camera=new T.OrthographicCamera(-.55,.55,1.81,.96,.1,6)
  camera.position.z=3
  scene.add(model.group,new T.HemisphereLight(0xfffaff,0xdde5ff,1.65))
@@ -95,6 +122,8 @@ async function startPresenter(){
    const u=ease((t-.76)/.24)
    right.forEach((b,j)=>b.quaternion.slerp(initial[j],1-u))
   }
+  const phase=performance.now()*.001
+  orient('Head',Q().setFromEuler(new T.Euler(.018*Math.sin(phase*2.1),.035*Math.sin(phase*1.5),0)))
   renderer.render(scene,camera)
   g.clearRect(0,0,1100,850);g.drawImage(renderer.domElement,0,0)
  }
