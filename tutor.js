@@ -2,7 +2,7 @@ const $=id=>document.getElementById(id),words=Object.keys(lessons),cap=w=>w[0]+w
 const activeModels=()=>$('scope').value==='100'?expanded.models:classifiers.citizen20
 const vocabulary=()=>activeModels().SVM.labels
 if(typeof expanded==='undefined'){
- scope.value='20';scope.options[0].disabled=true
+ $('scope').value='20';$('scope').options[0].disabled=true
  document.querySelector('#Home .grid article:last-child h2').textContent='Compare 17 runs'
 }else benchmarks.push(...expanded.report)
 const pages=['Home','Learn','Recognize','Quiz','Analyze','Dashboard']
@@ -165,10 +165,37 @@ $('scores').innerHTML=table(['Dataset','Model','Fit','Test','Train acc.','Test a
 benchmarks.forEach((r,i)=>$('which').add(new Option(titles[r.dataset]+' · '+r.model,i)))
 function matrix(){
  const r=benchmarks[$('which').value]
+ chart(r)
  $('features').textContent=notes[r.dataset]
  $('matrix').innerHTML=table(['Actual',...r.labels],r.matrix.map((a,i)=>[r.labels[i],...a.map((n,j)=>n?'<b style="color:'+(i===j?'green':'#ae4b22')+'">'+n+'</b>':'·')]))
 }
 $('which').value=benchmarks.findIndex(r=>r.dataset==='citizen'+vocabulary().length&&r.model==='SVM')
 $('which').onchange=matrix;matrix();go(location.hash.slice(1)||'Home')
 
+
+function chart(r){
+ const group=benchmarks.filter(t=>t.dataset===r.dataset)
+ const bar=(v,color)=>'<div style="background:#eef2fa;height:10px;border-radius:8px;overflow:hidden"><div style="height:100%;background:'+color+';width:'+100*v+'%"></div></div>'
+ const percent=v=>(v*100).toFixed(1)+'%'
+ const gap=(r.trainAccuracy-r.accuracy)*100
+ let html='<h2>Generalization · '+titles[r.dataset]+'</h2><small>Blue = training accuracy · Green = test accuracy</small>'
+ for(const t of group)html+='<p>'+t.model+' · '+percent(t.trainAccuracy)+' / '+percent(t.accuracy)+'</p>'+bar(t.trainAccuracy,'#1961c7')+bar(t.accuracy,'#168474')
+ html+='<p>'+r.model+' train–test gap: '+gap.toFixed(2)+' percentage points. '+(gap>15?'A large gap suggests overfitting.':'Compare the confusion matrix and macro F1 as well.')+'</p>'
+ const tree=(r.dataset==='citizen100'?expanded.models:classifiers[r.dataset])?.ID3
+ if(tree){
+ const totals={}
+ function visit(n){
+ if(!n.children)return
+ const i=tree.keep?tree.keep[n.feature]:n.feature
+ const key=r.dataset.startsWith('citizen')?(i<63?'Upper body':i<189?'Finger geometry':i<199?'Fingertip distances':i<203?'Tracking coverage':'Hand position and motion'):(r.dataset==='aslg_pc12'?['Words','Characters','Punctuation','Question flag']:['Words','Characters','Mean word length','Punctuation','Questions','Digits'])[i]
+ totals[key]=(totals[key]||0)+n.samples*n.gain
+ Object.values(n.children).forEach(visit)
+ }
+ visit(tree.tree)
+ const sum=Object.values(totals).reduce((a,b)=>a+b,0)
+ html+='<h2>ID3 feature importance</h2><small>Share of information gain weighted by node sample count.</small>'
+ for(const [name,value] of Object.entries(totals).sort((a,b)=>b[1]-a[1]))html+='<p>'+name+' · '+percent(value/sum)+'</p>'+bar(value/sum,'#6049b6')
+ }
+ $('review').innerHTML=html
+}
 
