@@ -3,7 +3,7 @@ const activeModels=()=>$('scope').value==='100'?expanded.models:classifiers.citi
 const vocabulary=()=>activeModels().SVM.labels
 if(typeof expanded==='undefined'){
  $('scope').value='20';$('scope').options[0].disabled=true
- document.querySelector('#Home .grid article:last-child h2').textContent='Compare 17 runs'
+ 
 }else benchmarks.push(...expanded.report)
 const pages=['Home','Learn','Recognize','Quiz','Analyze','Dashboard']
 let current='Home',quiz=[],step=0,points=0,answered=false,stream,url,token=0,busy=false,timer,engine,output
@@ -21,7 +21,8 @@ function go(key){
  $('answer').textContent='';$('votes').replaceChildren()
  if(key==='Learn')lesson(selected)
  if(key==='Quiz'){if(!quiz.length)reset();else showRound()}
- if(key==='Analyze')render()
+ if(key==='Analyze'){$('dock').append(canvas);render()}
+ if(key==='Home'){$('screen').prepend(canvas);if(typeof paint==='function')paint(true)}
  window.scrollTo(0,0)
 }
 let selected='WATER'
@@ -60,8 +61,11 @@ $('advance').onclick=()=>{if(!answered||step===4||busy)return;step++;answered=fa
 function classify(x){
  const res=Object.entries(activeModels()).map(([k,m])=>[k,predict(m,x)])
  const label=Object.fromEntries(res).SVM
+ const ranked=predict(activeModels().SVM,x,true)
+ const other=ranked.slice(1,3).map(r=>r[0]).join(' · ')
  $('votes').innerHTML=res.map(([k,v])=>'<div class="word">'+(k==='NB'?'Naive Bayes':k)+'<b>'+v+'</b></div>').join('')
- let msg=label
+ $('votes').insertAdjacentHTML('beforeend','<p>Other possible matches: '+other+'</p>')
+ let msg=res.some(r=>r[0]!=='SVM'&&r[1]===label)?label:'Possible: '+label
  if(current==='Quiz'){
  const ok=label===quiz[step]
  if(!answered){points+=Number(ok);answered=true;showRound();msg=(ok?'Match · ':'Different sign · ')+label}
@@ -129,7 +133,7 @@ async function run(file){
  else state('Recording · '+(i+1)+' / 20')
  if(id!==token)return
  const f=document.createElement('canvas');f.width=Math.min(video.videoWidth,720);f.height=Math.round(f.width*video.videoHeight/video.videoWidth)
- f.getContext('2d').drawImage(video,0,0,f.width,f.height);frames.push(f)
+ const ctx=f.getContext('2d');if($('flip').checked){ctx.translate(f.width,0);ctx.scale(-1,1)}ctx.drawImage(video,0,0,f.width,f.height);frames.push(f)
  if(!file)await wait(150)
  }
  state('Loading hand tracking…');await init()
@@ -146,7 +150,7 @@ async function run(file){
 }
 $('record').onclick=()=>run()
 $('upload').onchange=e=>{const file=e.target.files[0];if(file)run(file)}
-function render(){draw(null,$('letter').textContent||'A',.5,null)}
+function render(){if(current==='Analyze')draw(null,$('letter').textContent||'A',.5,null)}
 $('play').onclick=()=>{
  clearInterval(timer);const letters=$('spell').value.toUpperCase().replace(/[^A-Z]/g,'')
  if(!letters){$('letter').textContent='Enter English letters';return}

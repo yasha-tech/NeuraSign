@@ -10,9 +10,11 @@ function combined(x){
  }
  return [...upper,...shape,...d,...x.slice(-4),...extra]
 }
-function predict(m,x){
+function predict(m,x,rank=false){
+ if(m.rich)x=richInput(x)
  let z=m.mean.map((n,i)=>(x[i]-n)/m.scale[i])
  if(m.key!='base')z=z.map(n=>Math.max(-4,Math.min(4,n)))
+ if(m.multipliers)z=z.map((n,i)=>n*m.multipliers[i])
  const dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0)
  if(m.tree){
  if(m.keep)z=m.keep.map(i=>z[i])
@@ -34,6 +36,7 @@ function predict(m,x){
  for(let i=0;i<scores.length;i++)for(let j=i+1;j<scores.length;j++){
  scores[dot(m.weights[k],z)/norm+m.bias[k]>0?i:j]++;k++
  }}
+ if(rank)return scores.map((v,i)=>[m.labels[i],v]).sort((a,b)=>b[1]-a[1])
  return m.labels[scores.indexOf(Math.max(...scores))]
 }
 function summarize(frames){
@@ -59,5 +62,13 @@ function summarize(frames){
  x[777]=1
  if(!x.every(Number.isFinite)||x[774]<.5||Math.max(x[775],x[776])<.2)throw Error('Keep your shoulders and hands in view and try again.')
  return combined(x)
+}
+
+function richInput(x){
+ const out=x.slice(),dist=(i,j)=>Math.hypot(...[0,1,2].map(k=>x[i+k]-x[j+k]))
+ for(const start of [63,126])for(let i=1;i<=5;i++)for(let j=i+1;j<=5;j++)out.push(dist(start+12*i,start+12*j))
+ for(let i=9;i<15;i++)out.push(x[i]-x[i%3])
+ out.push(dist(9,12))
+ return out
 }
 
