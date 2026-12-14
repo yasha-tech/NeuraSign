@@ -6,7 +6,7 @@ async function startPresenter(){
   fetch:async k=>Uint8Array.from(atob(humanData[k]),x=>x.charCodeAt(0)).buffer,
   loadTexture:k=>new T.TextureLoader().loadAsync('data:image/webp;base64,'+humanData[k])
  }))
- await model.setConfig({gender:1,age:.25,weight:.42,hair:'short02',skin:'young_caucasian_male',clothes:['male_elegantsuit01']})
+ await model.setConfig({gender:1,age:.25,weight:.42,detail:{shoulders:-.52,chest:-.12,waist:-.22,vShape:-.08},hair:'short02',skin:'young_caucasian_male',clothes:['male_elegantsuit01']})
  if(location.protocol!=='file:'){
   await portrait.decode()
   const skinMap=new T.Texture(portrait)
@@ -72,7 +72,7 @@ async function startPresenter(){
    k=letter;r=({G:-1.45,H:-1.5,P:-2.6,Q:-2.8,J:-ease((t-.42)*2)})[k]||0
   }
   const target=V(x*.279,1.395-y*.267,.29+(i?.045:0)+.11*(1-depth))
-  if(target.y<1.1){target.z*=Math.max(.18,(target.y-.92)/.18);target.x-=s*.064}
+  if(target.y<1.1){target.z*=Math.max(.18,(target.y-.92)/.18);target.x-=s*.04}
   const lift=Math.max(0,target.y-1.38)
   orient(p+'Shoulder',Q().setFromAxisAngle(V(0,0,1),-s*lift*.8))
   const root=pos(bones[a]),dir=target.sub(root)
@@ -80,7 +80,7 @@ async function startPresenter(){
   const d=T.MathUtils.clamp(dir.length(),.075,l+m-.002)
   dir.normalize()
   const along=(d*d+l*l-m*m)/(2*d)
-  const pole=V(-s*.48,-1,.14)
+  const pole=V(-s*(target.y<1.05?.18:.48),-1,.14)
   pole.addScaledVector(dir,-dir.dot(pole)).normalize()
   const elbow=dir.clone().multiplyScalar(along).addScaledVector(pole,Math.sqrt(Math.max(0,l*l-along*along)))
   orient(a,Q().setFromUnitVectors(upper.normalize(),elbow.clone().normalize()))
@@ -176,4 +176,5 @@ async function startPresenter(){
  window.signRig=renderPose
  if(current==='Home')paint(!live);else render()
 }
+
 
