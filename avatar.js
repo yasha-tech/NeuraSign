@@ -1,5 +1,25 @@
 const canvas=document.getElementById('view'),g=canvas.getContext('2d')
-const portrait=new Image()
+const portrait=new Image(),handSheet=new Image()
+const handArt={
+ '5':[0,0,201,360,.44],flat:[420,0,612,360,.45],S:[850,0,1037,347,.41],
+ D:[0,416,199,771,.46],W:[420,416,618,771,.46],U:[850,416,1026,771,.46],
+ A:[0,835,233,1195,.43],O:[420,835,622,1183,.41],X:[850,835,1018,1185,.43]
+}
+handArt.B=handArt.flat
+function presenterHand(a,key){
+ const [x,y,cx,cy,s]=handArt[key.k],scale=s*(key.big?1.33:1)
+ g.save()
+ g.translate(...a.wrist)
+ g.rotate(key.r+(1-key.h)*1.32)
+ g.scale((a.i?1:-1)*scale,scale)
+ const height=cy-y
+ g.beginPath();g.moveTo(-218,-height);g.lineTo(218,-height)
+ g.lineTo(218,-40);g.lineTo(74,-40)
+ g.quadraticCurveTo(58,25,0,25);g.quadraticCurveTo(-58,25,-74,-40)
+ g.lineTo(-218,-40);g.closePath();g.clip()
+ g.drawImage(handSheet,x,y,410,height+26,x-cx,-height,410,height+26)
+ g.restore()
+}
 portrait.onload=()=>render()
 portrait.src='presenter.png'
 const skin='#e9a685',shadow='#a4604e'
@@ -133,7 +153,14 @@ function draw(frame,letter,t,following){
   limb(cuff,a.wrist,23,19,['#b97158','#ecb497','#d6876d'])
   const end=cuff.map((n,i)=>n*.84+a.elbow[i]*.16)
   limb(end,cuff,30,28,['#0e0d20','#1c1a32','#151528'])
-  hand(a.fingers,a.i===1?letter:null)
+  const key=frame?.hands?.[a.i]||(a.i&&letter&&['S','W','U','X'].includes(letter)?{k:letter,r:0,h:1,big:true}:null)
+  if(key&&handSheet.naturalWidth){
+   const axis=Math.atan2(a.wrist[1]-a.elbow[1],a.wrist[0]-a.elbow[0])
+   g.save();g.translate(...cuff);g.rotate(axis)
+   shape('M-8 -28 Q7 -31 18 -26 L18 26 Q7 30 -8 28Z',grad(0,-28,0,28,'#858ba4','#fafaff','#a0a6bb'))
+   g.restore()
+   presenterHand(a,key)
+  }else hand(a.fingers,a.i===1?letter:null)
  }
 }
 

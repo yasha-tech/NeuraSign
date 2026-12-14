@@ -4,6 +4,8 @@ const gestures='MAN WOMAN FATHER MOTHER HELLO HI I ME YOU MY YOUR LOVE WATER PLE
 function pose(w,t){
  const f=idle.map(p=>p.slice()),u=ease((t-.27)/.42),v=Math.sin(4*Math.PI*t),b=(1-Math.cos(4*Math.PI*t))/2
  function arm(i,x,y,r,k,h=1){
+ f.hands??=[]
+ f.hands[i]={r,k,h}
  const s=i?1:-1,P=(a,c)=>[(a-550)/279,(c-380)/267,-1-i]
  f[3+i]=P(550-s*(190+Math.max(0,400-y)*.29),Math.min(750,y+188));f[5+i]=P(x,y)
  const points=k==='5'||k==='flat'?openFingers:letterPose(k,0).map(([a,c])=>[(a-300)/1.35,(c-415)/1.35])
@@ -64,7 +66,14 @@ function paint(preview=false){
  const t=preview ? .25 : Math.min(1,(ms-q.start)/q.len)
  let frame=q.l?null:pose(q.w,t)
  const next=parts[i+1]
- if(frame&&next&&!next.l&&t>.78)frame=mix(frame,pose(next.w,0),ease((t-.78)/.22))
+ if(frame&&next&&!next.l&&t>.78){
+ const dest=pose(next.w,0),u=ease((t-.78)/.22)
+ const hands=frame.hands.map((a,j)=>{
+ const b=dest.hands[j],delta=b.r-a.r
+ return {k:u<.5?a.k:b.k,r:a.r+u*Math.atan2(Math.sin(delta),Math.cos(delta)),h:a.h+(b.h-a.h)*u}
+ })
+ frame=Object.assign(mix(frame,dest,u),{hands})
+ }
  draw(frame,q.l,t,next?.l)
  $('caption').textContent=q.l?q.w+' · '+q.l:q.chip.textContent
  $('toggle').textContent=live?'Ⅱ':'▶';$('timeline').value=1000*ms/total
@@ -84,4 +93,6 @@ for(const text of ['Man','I love you','Water please','Hello friend','Thank you']
 }
 $('dictionary').textContent=gestures.join(' · ')
 portrait.addEventListener('load',()=>{if(current==='Home')paint(true)})
+handSheet.onload=()=>{if(current==='Home')paint(!live);else render()}
+handSheet.src='hands.png'
 prepareStudio();requestAnimationFrame(loop)
